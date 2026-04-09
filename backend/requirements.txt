@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+langchain
+langgraph
+langchain-community
+langchain-core
+langchain-groq
+langchain-huggingface
+chromadb
+sentence-transformers
+pytesseract
+pillow
+unstructured
+openpyxl
+openai-whisper
+python-multipart
+python-dotenv
